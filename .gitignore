@@ -2,3 +2,4 @@ node_modules/
 dist/
 scrape.log
 .DS_Store
+.claude/
