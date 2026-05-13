@@ -1,4 +1,4 @@
-export const DISTANCE_OPTIONS = ['All', '5K', '10K', '15K', 'Half Marathon']
+export const DISTANCE_OPTIONS = ['All', '5K', '8K', '10K', '15K', 'Half Marathon', 'Marathon']
 
 export const STATE_OPTIONS = [
   { value: 'All', label: 'All States' },
